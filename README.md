@@ -55,6 +55,7 @@ Automação em Python para realizar o cadastro de produtos em uma plataforma de 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=walyson-santos&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=walyson-santos&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
 
 </div>
