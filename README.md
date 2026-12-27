@@ -42,7 +42,7 @@ Investiguei o desempenho de uma rede de varejo entre 2023 e 2025 para entender o
 
 <br>
 
----
+<img src="./assets/raio-zigue.svg" width="100%" alt="">
 
 <br>
 
@@ -64,7 +64,7 @@ Analisei os leads de uma plataforma de veículos para conhecer o perfil das pess
 
 <br>
 
----
+<img src="./assets/raio-zigue.svg" width="100%" alt="">
 
 <br>
 
