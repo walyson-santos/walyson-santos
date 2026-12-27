@@ -114,16 +114,7 @@ Criei um programa que faz sozinho o cadastro de produtos em uma plataforma de tr
 
 <img src="./assets/raio-zigue.svg" width="100%" alt="">
 
-## 📫 Contato
-
 <div align="center">
-
-Vamos conversar sobre dados? É só me chamar.
-
-<a href="https://www.linkedin.com/in/walyson-santos-72295a394/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/walyson-santos"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-
-<br><br>
 
 *Obrigado por visitar meu perfil!* ⚡
 
