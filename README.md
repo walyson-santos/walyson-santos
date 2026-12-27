@@ -14,13 +14,30 @@ Transformando dados em informações que apoiam decisões.
 
 Sou estudante de **Bacharelado em Sistemas de Informação** e estou direcionando minha formação para **Análise de Dados e Business Intelligence**.
 
-Tenho desenvolvido projetos práticos para aplicar conhecimentos de programação, análise e banco de dados — desde a exploração e preparação dos dados até a construção de consultas SQL e dashboards.
-
-Atualmente, meu foco é aprofundar meus conhecimentos em **Python, Pandas e PostgreSQL**, além de desenvolver projetos que aproximem a análise técnica das necessidades do negócio.
-
 - 🎯 **Objetivo:** oportunidade de estágio em Dados ou BI
 - 📚 **Estudando:** Python, Pandas, SQL e PostgreSQL
 - 📊 **Interesse:** análise exploratória, indicadores, modelagem de dados e visualização
+
+## 🚀 Projetos em destaque
+
+### 📊 [Análise de Varejo — Investigação da Queda de Faturamento](https://github.com/walyson-santos/projeto-analise-varejo)
+
+Projeto de análise de dados com foco em investigar a queda de faturamento de uma operação de varejo. O trabalho envolve exploração e preparação de dados com Python e Pandas, consultas e estruturação no PostgreSQL e desenvolvimento de um dashboard executivo no Power BI.
+
+**Tecnologias:** Python • Pandas • PostgreSQL • SQL • Power BI
+
+### 🚗 [Leads e Comportamento de Usuários — Mercado Automotivo](https://github.com/walyson-santos/analise-leads-mercado-automotivo)
+
+Análise do perfil dos leads e da navegação em uma plataforma de veículos, com consultas em SQL e dashboard no Excel.
+
+**Tecnologias:** SQL • PostgreSQL • Excel
+
+### 🤖 [Automação de Cadastro de Produtos](https://github.com/walyson-santos/automacao-cadastro-produtos)
+
+Automação em Python para realizar o cadastro de produtos em uma plataforma de treinamento, lendo os dados de um arquivo CSV e automatizando o preenchimento dos formulários.
+
+**Tecnologias:** Python • Pandas • PyAutoGUI • Python-dotenv
+
 
 ## 🧰 Tecnologias e ferramentas
 
@@ -35,21 +52,6 @@ Atualmente, meu foco é aprofundar meus conhecimentos em **Python, Pandas e Post
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
-
-## 🚀 Projetos em destaque
-
-### 📊 [Análise de Varejo — Investigação da Queda de Faturamento](https://github.com/walyson-santos/projeto-analise-varejo)
-
-Projeto de análise de dados com foco em investigar a queda de faturamento de uma operação de varejo. O trabalho envolve exploração e preparação de dados com Python e Pandas, consultas e estruturação no PostgreSQL e desenvolvimento de um dashboard executivo no Power BI.
-
-**Tecnologias:** Python • Pandas • PostgreSQL • SQL • Power BI
-
-### 🤖 [Automação de Cadastro de Produtos](https://github.com/walyson-santos/automacao-cadastro-produtos)
-
-Automação em Python para realizar o cadastro de produtos em uma plataforma de treinamento, lendo os dados de um arquivo CSV e automatizando o preenchimento dos formulários.
-
-**Tecnologias:** Python • Pandas • PyAutoGUI • Python-dotenv
-
 
 ## 📈 GitHub
 
