@@ -18,6 +18,8 @@ Atualmente, meu foco é aprofundar meus conhecimentos em **Python, Pandas e Post
 - 📚 **Estudando:** Python, Pandas, SQL e PostgreSQL
 - 📊 **Interesse:** análise exploratória, indicadores, modelagem de dados e visualização
 
+<img src="./assets/raio-linha.svg" width="100%" alt="">
+
 ## 🚀 Projetos em destaque
 
 ### 📊 [Análise de Varejo — Investigação da Queda de Faturamento](https://github.com/walyson-santos/projeto-analise-varejo)
