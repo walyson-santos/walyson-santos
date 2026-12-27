@@ -106,8 +106,9 @@ Criei um programa que faz sozinho o cadastro de produtos em uma plataforma de tr
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=walyson-santos&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&custom_title=Atividade%20no%20GitHub&hide_border=true&bg_color=000000&title_color=7aa2ff&text_color=e6edf3&icon_color=7aa2ff&locale=pt-br" alt="Atividade no GitHub" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=walyson-santos&layout=compact&custom_title=Linguagens%20mais%20usadas&hide_border=true&bg_color=000000&title_color=7aa2ff&text_color=e6edf3&icon_color=7aa2ff&locale=pt-br" alt="Linguagens mais usadas" />
+<img width="420" src="https://github-stats-extended.vercel.app/api?username=walyson-santos&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&card_width=420&custom_title=Atividade%20no%20GitHub&hide_border=true&bg_color=000000&title_color=7aa2ff&text_color=e6edf3&icon_color=7aa2ff&locale=pt-br" alt="Atividade no GitHub" />
+<br>
+<img width="420" src="https://github-stats-extended.vercel.app/api/top-langs/?username=walyson-santos&layout=compact&card_width=420&custom_title=Linguagens%20mais%20usadas&hide_border=true&bg_color=000000&title_color=7aa2ff&text_color=e6edf3&icon_color=7aa2ff&locale=pt-br" alt="Linguagens mais usadas" />
 
 </div>
 
