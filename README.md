@@ -1,10 +1,6 @@
  <div align="center">
 
-# Walyson Santos
-
-### Estudante de Sistemas de Informação | Dados & Business Intelligence
-
-Transformando dados em informações que apoiam decisões.
+<img src="./assets/banner.svg" width="100%" alt="Walyson Santos, Dados e Business Intelligence. Estudante de Sistemas de Informação.">
 
 </div>
 
