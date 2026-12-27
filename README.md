@@ -18,6 +18,8 @@ Atualmente, meu foco é aprofundar meus conhecimentos em **Python, Pandas e Post
 - 📚 **Estudando:** Python, Pandas, SQL e PostgreSQL
 - 📊 **Interesse:** análise exploratória, indicadores, modelagem de dados e visualização
 
+<br>
+
 ## 🧰 Tecnologias e ferramentas
 
 <div align="center">
