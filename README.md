@@ -106,22 +106,24 @@ Criei um programa que faz sozinho o cadastro de produtos em uma plataforma de tr
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=walyson-santos&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
-
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=walyson-santos&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=walyson-santos&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&custom_title=Atividade%20no%20GitHub&hide_border=true&bg_color=000000&title_color=7aa2ff&text_color=e6edf3&icon_color=7aa2ff&locale=pt-br" alt="Atividade no GitHub" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=walyson-santos&layout=compact&custom_title=Linguagens%20mais%20usadas&hide_border=true&bg_color=000000&title_color=7aa2ff&text_color=e6edf3&icon_color=7aa2ff&locale=pt-br" alt="Linguagens mais usadas" />
 
 </div>
 
+<img src="./assets/raio-zigue.svg" width="100%" alt="">
 
 ## 📫 Contato
 
-- **GitHub:** [@walyson-santos](https://github.com/walyson-santos)
-- **LinkedIn:** [Walyson Santos](https://www.linkedin.com/in/walyson-santos-72295a394/)
-
----
-
 <div align="center">
 
-*Obrigado por visitar meu perfil!*
+Vamos conversar sobre dados? É só me chamar.
+
+<a href="https://www.linkedin.com/in/walyson-santos-72295a394/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/walyson-santos"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+
+<br><br>
+
+*Obrigado por visitar meu perfil!* ⚡
 
 </div>
