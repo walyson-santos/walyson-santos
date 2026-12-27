@@ -10,6 +10,10 @@
 
 Sou estudante de **Bacharelado em Sistemas de Informação** e estou direcionando minha formação para **Análise de Dados e Business Intelligence**.
 
+Tenho desenvolvido projetos práticos para aplicar conhecimentos de programação, análise e banco de dados — desde a exploração e preparação dos dados até a construção de consultas SQL e dashboards.
+
+Atualmente, meu foco é aprofundar meus conhecimentos em **Python, Pandas e PostgreSQL**, além de desenvolver projetos que aproximem a análise técnica das necessidades do negócio.
+
 - 🎯 **Objetivo:** oportunidade de estágio em Dados ou BI
 - 📚 **Estudando:** Python, Pandas, SQL e PostgreSQL
 - 📊 **Interesse:** análise exploratória, indicadores, modelagem de dados e visualização
