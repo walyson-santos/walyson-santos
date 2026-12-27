@@ -22,24 +22,69 @@ Atualmente, meu foco é aprofundar meus conhecimentos em **Python, Pandas e Post
 
 ## 🚀 Projetos em destaque
 
-### 📊 [Análise de Varejo — Investigação da Queda de Faturamento](https://github.com/walyson-santos/projeto-analise-varejo)
+<br>
 
-Projeto de análise de dados com foco em investigar a queda de faturamento de uma operação de varejo. O trabalho envolve exploração e preparação de dados com Python e Pandas, consultas e estruturação no PostgreSQL e desenvolvimento de um dashboard executivo no Power BI.
+### [📊 Análise de Varejo: por que o faturamento caiu?](https://github.com/walyson-santos/projeto-analise-varejo)
 
-**Tecnologias:** Python • Pandas • PostgreSQL • SQL • Power BI
+Investiguei o desempenho de uma rede de varejo entre 2023 e 2025 para entender o faturamento, a rentabilidade e onde estavam os pontos de atenção.
 
-### 🚗 [Leads e Comportamento de Usuários — Mercado Automotivo](https://github.com/walyson-santos/analise-leads-mercado-automotivo)
+**O que eu fiz**
 
-Análise do perfil dos leads e da navegação em uma plataforma de veículos, com consultas em SQL e dashboard no Excel.
+- **Tratei os dados** com Python e Pandas: de 60.000 registros de vendas, ficaram 57.650 válidos.
+- **Organizei e consultei** as bases no PostgreSQL, ligando vendas, produtos, lojas e devoluções.
+- **Criei um dashboard** no Power BI com três páginas: visão geral, produtos e lojas.
 
-**Tecnologias:** SQL • PostgreSQL • Excel
+**Resultado:** faturamento líquido de R$ 9,5 milhões e margem bruta de 29,32%, com recomendações sobre sazonalidade, produtos e lojas em queda.
 
-### 🤖 [Automação de Cadastro de Produtos](https://github.com/walyson-santos/automacao-cadastro-produtos)
+`Python` `Pandas` `PostgreSQL` `SQL` `Power BI`
 
-Automação em Python para realizar o cadastro de produtos em uma plataforma de treinamento, lendo os dados de um arquivo CSV e automatizando o preenchimento dos formulários.
+[Ver o projeto completo →](https://github.com/walyson-santos/projeto-analise-varejo)
 
-**Tecnologias:** Python • Pandas • PyAutoGUI • Python-dotenv
+<br>
 
+---
+
+<br>
+
+### [🚗 Leads do Mercado Automotivo: quem procura e o que procura?](https://github.com/walyson-santos/analise-leads-mercado-automotivo)
+
+Analisei os leads de uma plataforma de veículos para conhecer o perfil das pessoas e o que elas mais visitam.
+
+**O que eu fiz**
+
+- **Consultei os dados** no PostgreSQL com SQL, criando faixas de idade e de salário.
+- **Estudei o perfil** por gênero, idade, situação profissional e faixa salarial.
+- **Montei um dashboard** no Excel com o perfil dos leads e a navegação.
+
+**Resultado:** 96% das visitas foram para seminovos, e 49% dos leads têm entre 20 e 40 anos.
+
+`SQL` `PostgreSQL` `Excel`
+
+[Ver o projeto completo →](https://github.com/walyson-santos/analise-leads-mercado-automotivo)
+
+<br>
+
+---
+
+<br>
+
+### [🤖 Automação de Cadastro de Produtos](https://github.com/walyson-santos/automacao-cadastro-produtos)
+
+Criei um programa que faz sozinho o cadastro de produtos em uma plataforma de treinamento, para não precisar digitar um por um.
+
+**O que eu fiz**
+
+- **Lê os produtos** de um arquivo CSV.
+- **Abre o navegador** e faz o login.
+- **Preenche o formulário** e cadastra cada produto.
+
+**Resultado:** uma tarefa repetitiva que passa a ser feita automaticamente.
+
+`Python` `Pandas` `PyAutoGUI` `Python-dotenv`
+
+[Ver o projeto completo →](https://github.com/walyson-santos/automacao-cadastro-produtos)
+
+<br>
 
 ## 🧰 Tecnologias e ferramentas
 
